@@ -1,0 +1,6 @@
+{
+  "name": "Wishcraft — Personalized Birthday Surprise Builder",
+  "description": "Create an interactive birthday surprise webpage with animated name reveal, photo gallery, balloon popups, candle-blowing cake, favorite music, heartfelt notes, and a shareable link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

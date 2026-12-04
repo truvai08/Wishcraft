@@ -1,0 +1,800 @@
+{
+  "demo": {
+    "id": "demo",
+    "createdAt": "2026-12-04T12:12:50.897Z",
+    "data": {
+      "id": "demo",
+      "theme": "midnight-rose",
+      "recipientName": "Aarav",
+      "senderName": "Meera",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#E8799B"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#E9C46A"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#56CFE1"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#B892FF"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#F4A261"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#F2B5D4"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  },
+  "rohan-5e2e24": {
+    "id": "rohan-5e2e24",
+    "createdAt": "2026-12-04T12:12:50.898Z",
+    "data": {
+      "id": "rohan-5e2e24",
+      "theme": "golden-hour",
+      "recipientName": "Rohan",
+      "senderName": "Maya",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#E8799B"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#E9C46A"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#56CFE1"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#B892FF"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#F4A261"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#F2B5D4"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  },
+  "rohan-gem": {
+    "id": "rohan-gem",
+    "createdAt": "2026-12-04T12:39:54.004Z",
+    "data": {
+      "id": "rohan-gem",
+      "theme": "midnight-rose",
+      "recipientName": "Rohan",
+      "senderName": "Maya",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#E8799B"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#E9C46A"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#56CFE1"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#B892FF"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#F4A261"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#F2B5D4"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  },
+  "diya-joy": {
+    "id": "diya-joy",
+    "createdAt": "2026-12-04T12:47:07.403Z",
+    "data": {
+      "id": "diya-joy",
+      "theme": "honey-beige",
+      "recipientName": "Diya",
+      "senderName": "Kabir",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#D95F76"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#5C947B"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#DF9D38"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#8E74BA"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#5699B8"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#E88565"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  },
+  "diya-hbd": {
+    "id": "diya-hbd",
+    "createdAt": "2026-12-04T12:47:47.095Z",
+    "data": {
+      "id": "diya-hbd",
+      "theme": "honey-beige",
+      "recipientName": "Diya",
+      "senderName": "Kabir",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#D95F76"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#5C947B"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#DF9D38"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#8E74BA"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#5699B8"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#E88565"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  },
+  "aarav-joy": {
+    "id": "aarav-joy",
+    "createdAt": "2026-12-04T13:00:08.061Z",
+    "data": {
+      "id": "aarav-joy",
+      "theme": "honey-beige",
+      "recipientName": "Aarav",
+      "senderName": "Meera",
+      "relationshipTag": "For my favorite person in the room",
+      "heroHeadline": "Happy Birthday",
+      "heroSubtitle": "Sending you oceans of warmth, late-night laughter, and a little corner of the internet built just for you.",
+      "heroPhotoUrl": "/src/assets/images/hero_birthday_portrait_1796386084781.jpg",
+      "birthdayDate": "2026-12-07",
+      "cakeMessage": "Close your eyes, make a big wish, and tap the candles.",
+      "candleCount": 5,
+      "music": {
+        "sourceType": "builtin",
+        "builtinTrackId": "starlight-box",
+        "trackTitle": "Starlight Birthday Box",
+        "artistName": "Our Birthday Soundtrack",
+        "youtubeUrl": "",
+        "audioUrl": ""
+      },
+      "balloons": [
+        {
+          "id": "b1",
+          "label": "Wish 01",
+          "wish": "May every quiet coffee morning this year feel effortless and bright.",
+          "color": "#D95F76"
+        },
+        {
+          "id": "b2",
+          "label": "Wish 02",
+          "wish": "Here is to spontaneous road trips with the playlist turned all the way up.",
+          "color": "#5C947B"
+        },
+        {
+          "id": "b3",
+          "label": "Wish 03",
+          "wish": "Never lose the way you make everyone at the table laugh until they cry.",
+          "color": "#DF9D38"
+        },
+        {
+          "id": "b4",
+          "label": "Wish 04",
+          "wish": "May the big leap you have been dreaming about land better than imagined.",
+          "color": "#8E74BA"
+        },
+        {
+          "id": "b5",
+          "label": "Wish 05",
+          "wish": "More golden evenings, zero unread alarms, and cake for breakfast.",
+          "color": "#5699B8"
+        },
+        {
+          "id": "b6",
+          "label": "Wish 06",
+          "wish": "You are deeply appreciated—today and on all the ordinary Tuesdays too.",
+          "color": "#E88565"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "g1",
+          "url": "/src/assets/images/gallery_roadtrip_sunset_1796386085420.jpg",
+          "caption": "Golden hour drive along the coast—zero GPS, best detour ever.",
+          "date": "Oct 2025"
+        },
+        {
+          "id": "g2",
+          "url": "/src/assets/images/gallery_coffee_morning_1796386085901.jpg",
+          "caption": "Slow Sunday coffee & the note you kept inside your jacket.",
+          "date": "Jan 2026"
+        },
+        {
+          "id": "g3",
+          "url": "/src/assets/images/gallery_sparklers_night_1796386086136.jpg",
+          "caption": "Midnight sparklers when we promised to celebrate every small win.",
+          "date": "Jun 2026"
+        },
+        {
+          "id": "g4",
+          "url": "/src/assets/images/gallery_cake_candles_1796386086564.jpg",
+          "caption": "Save the first slice—tonight is all yours.",
+          "date": "Today"
+        }
+      ],
+      "letterTitle": "A Letter Before Midnight",
+      "letterPages": [
+        "Another trip around the sun, and somehow you still manage to make every ordinary evening feel like a scene worth remembering. From late-night tea runs to quietly cheering people on when no one is looking, you bring a steadiness and warmth that is rare.",
+        "I put this little page together so you could always come back to a snapshot of how much you mean to the people around you. Take your time scrolling through the photos, pop a few balloons, and do not forget to blow out the candles.",
+        "Whatever this next year brings—new cities, bold goals, or quiet weekends—I hope it treats you with the exact same kindness you hand out so freely. Happy Birthday, Aarav."
+      ],
+      "comfortNotes": [
+        {
+          "id": "n1",
+          "prompt": "Open when you need a smile",
+          "message": "Remember the coastal detour when we got completely lost and still found the best sunset spot on earth. You turn chaos into stories."
+        },
+        {
+          "id": "n2",
+          "prompt": "Open when you feel overwhelmed",
+          "message": "Breathe out. You do not have to solve everything tonight. Look how far you have already carried yourself this year."
+        },
+        {
+          "id": "n3",
+          "prompt": "Open for your next adventure",
+          "message": "Next round of coffee and plane tickets is on me—pick the destination whenever you are ready."
+        },
+        {
+          "id": "n4",
+          "prompt": "One thing I admire most",
+          "message": "You listen with your whole attention. People feel genuinely safe around you, and that is a superpower."
+        }
+      ],
+      "secretMessage": "P.S. Check your jacket pocket tonight—there is a real handwritten card and dinner reservation waiting for 8:00 PM.",
+      "wishes": [
+        {
+          "id": "w1",
+          "author": "Kabir",
+          "message": "Happy birthday legend! Still undefeated at rooftop trivia.",
+          "createdAt": "2026-12-03T18:30:00Z"
+        },
+        {
+          "id": "w2",
+          "author": "Ananya",
+          "message": "Wishing you the warmest year ahead—save me a corner piece of cake!",
+          "createdAt": "2026-12-03T20:15:00Z"
+        }
+      ],
+      "passcode": ""
+    }
+  }
+}
